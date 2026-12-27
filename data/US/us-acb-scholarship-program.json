@@ -14,8 +14,8 @@
   },
   "deadline": {
     "type": "annual",
-    "date": "2027-02-14",
-    "notes": "Verify the current cycle's deadline against the source.",
+    "date": "2027-02-05",
+    "notes": "2027-2028 school year: applications accepted online Nov 1, 2026 through Feb 5, 2027, 11:59 pm CST (acb.org/scholarships, read 2026-12-26).",
     "opens": "2026-11-01"
   },
   "eligibility": {
@@ -57,8 +57,6 @@
   },
   "status": "needs-review",
   "review_flags": [
-    "Geography: \"United States\" \u2014 verify scope/counties (stub scope=national).",
-    "Source basis looks like 'merit-need'; stub says 'identity' \u2014 verify.",
-    "Apply link was /scholarship (404); the live page is /scholarships. Cleared rather than guessed \u2014 confirm whether ACB has a distinct application URL."
+    "No separate application URL: applicants register an ACB account and apply from the info page."
   ]
 }
