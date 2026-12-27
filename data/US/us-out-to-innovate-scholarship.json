@@ -15,7 +15,7 @@
   "deadline": {
     "type": "annual",
     "date": "2026-06-30",
-    "notes": "Verify the current cycle's deadline against the source."
+    "notes": "The 2026/2027 portal closed June 30, 2026. Next cycle begins Spring 2027; the 2027/2028 application link will be posted on the info page (read 2026-12-26)."
   },
   "eligibility": {
     "residency": [
@@ -42,7 +42,7 @@
   },
   "links": {
     "info_url": "https://www.outtoinnovate.org/scholarships",
-    "apply_url": "https://www.outtoinnovate.org/apply-for-a-scholarship-for-the-2026-2027-academic-year-deadline-june-30-2026-"
+    "apply_url": null
   },
   "provenance": {
     "source_url": "https://www.outtoinnovate.org/scholarships",
@@ -51,5 +51,8 @@
     "verification_method": "manual",
     "added": "2026-06-16"
   },
-  "status": "needs-review"
+  "status": "needs-review",
+  "review_flags": [
+    "Apply link was the 2026/2027 cycle page, now 404. Cleared; re-add when the 2027/2028 link is posted in Spring 2027."
+  ]
 }
