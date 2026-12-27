@@ -50,11 +50,11 @@
   "provenance": {
     "source_url": "https://www.cobellscholar.org/",
     "source_name": "Indigenous Education, Inc.",
-    "last_verified": "2026-08-24",
+    "last_verified": "2026-12-26",
     "verification_method": "manual",
     "added": "2026-06-16"
   },
-  "status": "needs-review",
+  "status": "active",
   "review_flags": [
     "Geography: \"Enrolled members of U.S. Federally-recognized American Indian Tribes and Alaska Native Corporations \" \u2014 verify scope/counties (stub scope=national).",
     "Site restructured: /our-scholarships and /application-process both 404. Repointed to the working org root; re-add the deep links once the new paths are confirmed."
