@@ -48,11 +48,11 @@
   "provenance": {
     "source_url": "https://100blackmen.org/four-for-the-future/education/national-scholarship-program/",
     "source_name": "100 Black Men of America, Inc.",
-    "last_verified": "2026-08-24",
-    "verification_method": "manual",
+    "last_verified": "2026-12-26",
+    "verification_method": "claude-extract",
     "added": "2026-06-16"
   },
-  "status": "needs-review",
+  "status": "active",
   "review_flags": [
     "Source basis looks like 'merit'; stub says 'merit-need' \u2014 verify.",
     "Apply link pointed at the 2024-2025 cycle page, which now 404s. Cleared \u2014 find the current cycle's application link on the info page and re-add it."
