@@ -43,7 +43,7 @@
   },
   "links": {
     "info_url": "https://www.bryancameroneducationfoundation.org/scholarship",
-    "apply_url": "https://www.bryancameroneducationfoundation.org/component/jsfsubmit/4"
+    "apply_url": null
   },
   "provenance": {
     "source_url": "https://www.bryancameroneducationfoundation.org/scholarship",
@@ -52,5 +52,8 @@
     "verification_method": "manual",
     "added": "2026-06-16"
   },
-  "status": "active"
+  "status": "active",
+  "review_flags": [
+    "Apply link removed 2027-01-01: the stored form URL returns 404. Applicants apply from the info page."
+  ]
 }
