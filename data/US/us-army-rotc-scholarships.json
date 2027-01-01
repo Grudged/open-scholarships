@@ -1,0 +1,57 @@
+{
+  "id": "us-army-rotc-scholarships",
+  "name": "Army ROTC Scholarships",
+  "sponsor": "U.S. Army",
+  "sponsor_type": "federal",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "service",
+    "renewable": null,
+    "notes": "Scholarship plus $420 a month during the school year and $1,200 a year for books."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-03-04",
+    "notes": "High school applications must be started by March 4, 2027; the final board round is due March 8, 2027.",
+    "opens": "2026-06-14"
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior",
+      "undergraduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "High school students entering college, current college students and active-duty enlisted Soldiers who join Army ROTC at a participating school",
+      "High school students can apply after finishing junior year"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.goarmy.com/careers-and-jobs/find-your-path/army-officers/rotc/scholarships",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.goarmy.com/careers-and-jobs/find-your-path/army-officers/rotc/scholarships",
+    "source_name": "U.S. Army",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "us-fund-for-education-abroad-scholarships",
+  "name": "Fund for Education Abroad Scholarships",
+  "sponsor": "Fund for Education Abroad",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "need",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-02-03",
+    "notes": "The Summer/Fall 2027 application is due February 3, 2027 at noon Eastern."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "community-college"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "At least 18; U.S. citizen, permanent resident or DACA recipient; enrolled full-time as an undergraduate at a U.S. institution",
+      "Demonstrated financial need: SAI under 20,000, Pell Grant eligible, or has accepted student loans"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://fundforeducationabroad.org/scholarships/",
+    "apply_url": "https://fundforeducationabroad.org/apply/"
+  },
+  "provenance": {
+    "source_url": "https://fundforeducationabroad.org/scholarships/",
+    "source_name": "Fund for Education Abroad",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

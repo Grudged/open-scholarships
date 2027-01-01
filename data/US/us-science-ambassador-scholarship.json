@@ -1,0 +1,56 @@
+{
+  "id": "us-science-ambassador-scholarship",
+  "name": "Science Ambassador Scholarship",
+  "sponsor": "Cards Against Humanity",
+  "sponsor_type": "private",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 20000,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": "Five one-time $20,000 awards toward undergraduate STEM tuition."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "The 2027 cycle closed December 14, 2026; winners are announced in spring 2027."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior",
+      "undergraduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Women and non-binary students who are high school seniors or undergraduates majoring in any STEM field",
+      "Apply with a three-minute video explaining a STEM topic"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.scienceambassadorscholarship.org/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.scienceambassadorscholarship.org/",
+    "source_name": "Cards Against Humanity",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

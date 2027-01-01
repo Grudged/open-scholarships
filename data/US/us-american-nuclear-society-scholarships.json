@@ -1,0 +1,60 @@
+{
+  "id": "us-american-nuclear-society-scholarships",
+  "name": "American Nuclear Society Scholarships",
+  "sponsor": "American Nuclear Society",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": 1000,
+    "amount_max": 5000,
+    "currency": "USD",
+    "basis": "field",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-02-01",
+    "notes": "Undergraduate and graduate deadline February 1; incoming freshman and community college/trade school deadline April 1.",
+    "opens": "2026-11-01"
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior",
+      "undergraduate",
+      "graduate",
+      "community-college",
+      "adult-returning"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Incoming freshmen, undergraduate, graduate, community college and nontraditional students in nuclear science and technology",
+      "U.S. citizens or permanent residents enrolled at an accredited U.S. institution"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.ans.org/scholarships/",
+    "apply_url": "https://www.ans.org/scholarships/before/"
+  },
+  "provenance": {
+    "source_url": "https://www.ans.org/scholarships/",
+    "source_name": "American Nuclear Society",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

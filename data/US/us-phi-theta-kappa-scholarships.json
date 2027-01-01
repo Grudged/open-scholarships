@@ -1,0 +1,55 @@
+{
+  "id": "us-phi-theta-kappa-scholarships",
+  "name": "Phi Theta Kappa Scholarships",
+  "sponsor": "Phi Theta Kappa Honor Society",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "varies",
+    "date": null,
+    "notes": "Deadlines vary by scholarship."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "community-college"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "For Phi Theta Kappa members at community colleges",
+      "Transfer scholarships from partner four-year universities plus competitive awards for academics, leadership, service and career readiness"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.ptk.org/scholarships/how-our-scholarships-work/",
+    "apply_url": "https://www.ptk.org/scholarships/apply-now/"
+  },
+  "provenance": {
+    "source_url": "https://www.ptk.org/scholarships/how-our-scholarships-work/",
+    "source_name": "Phi Theta Kappa Honor Society",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

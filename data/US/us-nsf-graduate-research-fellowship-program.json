@@ -1,0 +1,55 @@
+{
+  "id": "us-nsf-graduate-research-fellowship-program",
+  "name": "NSF Graduate Research Fellowship Program",
+  "sponsor": "National Science Foundation",
+  "sponsor_type": "federal",
+  "type": "fellowship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 53000,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": "$53,000 each year for three years over a five-year period."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "The 2027 competition closed in October 2026 (deadlines October 19-23 by field)."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Graduate students pursuing research-based degrees in STEM",
+      "See 'Am I Eligible?' on the source for citizenship and year-of-study rules"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.nsf.gov/funding/initiatives/grfp",
+    "apply_url": "https://www.nsf.gov/funding/initiatives/grfp/how-to-apply"
+  },
+  "provenance": {
+    "source_url": "https://www.nsf.gov/funding/initiatives/grfp",
+    "source_name": "National Science Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

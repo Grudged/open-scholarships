@@ -1,0 +1,55 @@
+{
+  "id": "us-jack-kent-cooke-undergraduate-transfer-scholarship",
+  "name": "Jack Kent Cooke Undergraduate Transfer Scholarship",
+  "sponsor": "Jack Kent Cooke Foundation",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 55000,
+    "currency": "USD",
+    "basis": "merit-need",
+    "renewable": true,
+    "notes": "Last-dollar award of up to $55,000 a year for two to three years."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "The application is closed; dates for the next cycle are not yet posted."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "community-college"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 3.5,
+    "citizenship": [],
+    "other": [
+      "Current community college or two-year students with sophomore status by January 1, 2027, or recent graduates (since spring 2022), with no prior four-year enrollment",
+      "Cumulative GPA of 3.5 or better; unmet financial need with a maximum adjusted gross income of $95,000"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/",
+    "apply_url": "https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/how-to-apply/"
+  },
+  "provenance": {
+    "source_url": "https://www.jkcf.org/our-scholarships/undergraduate-transfer-scholarship/",
+    "source_name": "Jack Kent Cooke Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

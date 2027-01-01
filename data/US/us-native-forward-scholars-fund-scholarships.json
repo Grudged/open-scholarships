@@ -1,0 +1,56 @@
+{
+  "id": "us-native-forward-scholars-fund-scholarships",
+  "name": "Native Forward Scholars Fund Scholarships",
+  "sponsor": "Native Forward Scholars Fund",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "identity",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "varies",
+    "date": null,
+    "notes": "Each scholarship has its own dates; the 2027-2028 general application is listed as open."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Must demonstrate Tribal affiliation with a Tribal Eligibility Certificate and be eligible for federal financial aid",
+      "Undergraduate, graduate and professional scholarships, each with its own tribal eligibility rules"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.nativeforward.org/scholarship-finder/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.nativeforward.org/scholarship-finder/",
+    "source_name": "Native Forward Scholars Fund",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

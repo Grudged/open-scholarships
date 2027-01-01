@@ -1,0 +1,56 @@
+{
+  "id": "us-cybercorps-scholarship-for-service",
+  "name": "CyberCorps Scholarship for Service",
+  "sponsor": "U.S. Office of Personnel Management / National Science Foundation",
+  "sponsor_type": "federal",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "service",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "varies",
+    "date": null,
+    "notes": "Apply through a participating institution; each sets its own dates."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "U.S. citizens or lawful permanent residents who are full-time bachelor's or master's students in a cybersecurity-focused program at a participating institution",
+      "Scholarship for Service: recipients work in government cybersecurity after graduation"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://sfs.opm.gov/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://sfs.opm.gov/",
+    "source_name": "U.S. Office of Personnel Management / National Science Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

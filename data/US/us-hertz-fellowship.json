@@ -1,0 +1,55 @@
+{
+  "id": "us-hertz-fellowship",
+  "name": "Hertz Fellowship",
+  "sponsor": "Fannie and John Hertz Foundation",
+  "sponsor_type": "foundation",
+  "type": "fellowship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 250000,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": "Up to five years of funding valued at up to $250,000."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "The 2027 application opened August 31, 2026 and closed October 30, 2026."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Must be a first- or second-year PhD student in fall 2027",
+      "Full-time, in-person PhD in the applied physical and biological sciences, mathematics or engineering"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.hertzfoundation.org/hertz-fellowship/",
+    "apply_url": "https://www.hertzfoundation.org/hertz-fellowship/apply/"
+  },
+  "provenance": {
+    "source_url": "https://www.hertzfoundation.org/hertz-fellowship/",
+    "source_name": "Fannie and John Hertz Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

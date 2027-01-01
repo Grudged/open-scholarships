@@ -1,0 +1,56 @@
+{
+  "id": "us-charles-b-rangel-international-affairs-graduate-fellowship",
+  "name": "Charles B. Rangel International Affairs Graduate Fellowship",
+  "sponsor": "U.S. Department of State (administered by Howard University)",
+  "sponsor_type": "federal",
+  "type": "fellowship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit-need",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-01-29",
+    "notes": "Application deadline January 29, 2027."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 3.2,
+    "citizenship": [],
+    "other": [
+      "U.S. citizens with a cumulative undergraduate GPA of at least 3.2, entering a two-year master's program at a Department-approved institution in the Washington, D.C., area",
+      "10 fellows selected each year for careers as U.S. Foreign Service Officers; applicants must take the Foreign Service Officer Test",
+      "Selection weighs academic excellence, leadership and financial need"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://rangelprogram.org/graduate-fellowship-program/",
+    "apply_url": "https://rangelprogram.org/graduate-fellowship-program/application-requirements/"
+  },
+  "provenance": {
+    "source_url": "https://rangelprogram.org/graduate-fellowship-program/",
+    "source_name": "U.S. Department of State (administered by Howard University)",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

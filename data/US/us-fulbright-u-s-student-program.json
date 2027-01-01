@@ -1,0 +1,56 @@
+{
+  "id": "us-fulbright-u-s-student-program",
+  "name": "Fulbright U.S. Student Program",
+  "sponsor": "U.S. Department of State",
+  "sponsor_type": "federal",
+  "type": "fellowship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "The 2027-2028 competition closed October 6, 2026; the 2028-2029 application launches in spring 2027."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "U.S. citizens who will hold a bachelor's degree by the award start date and do not have a Ph.D.",
+      "Funds study, research or English teaching abroad; over 1,800 awards annually"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://us.fulbrightonline.org/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://us.fulbrightonline.org/",
+    "source_name": "U.S. Department of State",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

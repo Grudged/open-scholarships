@@ -1,0 +1,55 @@
+{
+  "id": "us-doe-computational-science-graduate-fellowship",
+  "name": "DOE Computational Science Graduate Fellowship",
+  "sponsor": "U.S. Department of Energy (administered by the Krell Institute)",
+  "sponsor_type": "federal",
+  "type": "fellowship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 45000,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": true,
+    "notes": "$45,000 annual stipend plus full tuition and fees; renewable up to four years."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-01-07",
+    "notes": "Applications for the 2027-2028 cohort are due January 7, 2027."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "U.S. citizens and lawful permanent residents; senior undergraduates and first-year graduate students planning full-time doctoral study",
+      "Includes a 12-week research experience at a DOE laboratory"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.krellinst.org/csgf/",
+    "apply_url": "https://csgf.krellinst.org/"
+  },
+  "provenance": {
+    "source_url": "https://www.krellinst.org/csgf/",
+    "source_name": "U.S. Department of Energy (administered by the Krell Institute)",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

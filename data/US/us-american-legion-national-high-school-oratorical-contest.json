@@ -1,0 +1,55 @@
+{
+  "id": "us-american-legion-national-high-school-oratorical-contest",
+  "name": "American Legion National High School Oratorical Contest",
+  "sponsor": "The American Legion",
+  "sponsor_type": "civic",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 25000,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "varies",
+    "date": null,
+    "notes": "Contests run through local posts and state departments on their own dates; contact a local American Legion post."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "High school students under age 20; speech contest on the U.S. Constitution",
+      "National winner receives $25,000, second place $22,500, third $20,000; each state winner who competes in the national first round receives $2,000"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.legion.org/get-involved/youth-programs/oratorical-contest",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.legion.org/get-involved/youth-programs/oratorical-contest",
+    "source_name": "The American Legion",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

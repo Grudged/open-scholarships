@@ -1,0 +1,54 @@
+{
+  "id": "us-national-medical-fellowships-scholarships",
+  "name": "National Medical Fellowships Scholarships",
+  "sponsor": "National Medical Fellowships",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit-need",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "No scholarship cycle is open; the source says new opportunities are on the way."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Need- and merit-based awards for enrolled medical students, many of them renewable"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://nmfonline.org/scholarships-programs/programs-portfolio-overview/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://nmfonline.org/scholarships-programs/programs-portfolio-overview/",
+    "source_name": "National Medical Fellowships",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "us-critical-language-scholarship-program",
+  "name": "Critical Language Scholarship Program",
+  "sponsor": "U.S. Department of State",
+  "sponsor_type": "federal",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "Applications are due in November each year; see the source for the exact date."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "U.S. citizens or nationals (permanent residents are not eligible) who are at least 18 by May 15, 2027 and enrolled in a degree program",
+      "Intensive summer language study overseas in Arabic, Chinese, Hindi, Japanese, Korean, Persian, Portuguese, Russian or Swahili"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://clscholarship.org/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://clscholarship.org/",
+    "source_name": "U.S. Department of State",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

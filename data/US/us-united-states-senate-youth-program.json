@@ -1,0 +1,55 @@
+{
+  "id": "us-united-states-senate-youth-program",
+  "name": "United States Senate Youth Program",
+  "sponsor": "The Hearst Foundations",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 12500,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "varies",
+    "date": null,
+    "notes": "Application deadlines vary by state; states submitted their 2027 delegates by December 1, 2026."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "High school juniors or seniors actively serving in an elected or appointed leadership position",
+      "Two delegates per state, selected by state education officials; each receives a $12,500 undergraduate scholarship"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://ussenateyouth.org/",
+    "apply_url": "https://ussenateyouth.org/selection_process_qualify/"
+  },
+  "provenance": {
+    "source_url": "https://ussenateyouth.org/",
+    "source_name": "The Hearst Foundations",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

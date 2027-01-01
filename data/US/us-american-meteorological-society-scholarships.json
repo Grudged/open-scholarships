@@ -1,0 +1,57 @@
+{
+  "id": "us-american-meteorological-society-scholarships",
+  "name": "American Meteorological Society Scholarships",
+  "sponsor": "American Meteorological Society",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 10000,
+    "currency": "USD",
+    "basis": "field",
+    "renewable": null,
+    "notes": "Senior named scholarships range from $2,000 to $10,000; graduate fellowships carry larger stipends."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-01-15",
+    "notes": "Graduate fellowships are due January 15, 2027; first-year and senior undergraduate scholarships are due January 31, 2027."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior",
+      "undergraduate",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Students in atmospheric and related sciences",
+      "First-year undergraduate scholarship, senior named scholarships (about 14 awards) and graduate fellowships"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.ametsoc.org/ams/information-for/students/ams-scholarships-and-fellowships/",
+    "source_name": "American Meteorological Society",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "us-evans-scholarship",
+  "name": "Evans Scholarship",
+  "sponsor": "Western Golf Association Evans Scholars Foundation",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit-need",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "Apply at the start of senior year of high school or as a college freshman; see the source for this cycle's dates."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior",
+      "undergraduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Golf caddies with at least two years of regular caddying, above a B average in college-prep courses, demonstrated financial need and outstanding character",
+      "Full tuition and housing scholarship"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://wgaesf.org/a-life-changing-opportunity",
+    "apply_url": "https://wgaesf.org/a-life-changing-opportunity/applying-evans-scholarship"
+  },
+  "provenance": {
+    "source_url": "https://wgaesf.org/a-life-changing-opportunity",
+    "source_name": "Western Golf Association Evans Scholars Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

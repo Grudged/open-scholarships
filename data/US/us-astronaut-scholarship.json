@@ -1,0 +1,55 @@
+{
+  "id": "us-astronaut-scholarship",
+  "name": "Astronaut Scholarship",
+  "sponsor": "Astronaut Scholarship Foundation",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 15000,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-03-29",
+    "notes": "Faculty nomination required; university liaisons must submit nominations by March 29, 2027."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "U.S. citizens who are sophomores or juniors at an Astronaut Scholarship Foundation partner university, seeking a STEM degree with plans to pursue research",
+      "Must be nominated by faculty; students planning to practice professional medicine are not eligible"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.astronautscholarship.org/programs/astronaut-scholar-award/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.astronautscholarship.org/programs/astronaut-scholar-award/",
+    "source_name": "Astronaut Scholarship Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

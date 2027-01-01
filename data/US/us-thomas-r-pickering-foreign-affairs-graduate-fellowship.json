@@ -1,0 +1,56 @@
+{
+  "id": "us-thomas-r-pickering-foreign-affairs-graduate-fellowship",
+  "name": "Thomas R. Pickering Foreign Affairs Graduate Fellowship",
+  "sponsor": "U.S. Department of State (administered by Howard University)",
+  "sponsor_type": "federal",
+  "type": "fellowship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 55000,
+    "currency": "USD",
+    "basis": "merit-need",
+    "renewable": null,
+    "notes": "10 fellowships of up to $55,000 a year for two years."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "See the source for the 2027 deadline; applicants without passing Foreign Service Officer Test results must test in the January 2027 window."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 3.2,
+    "citizenship": [],
+    "other": [
+      "Cumulative undergraduate GPA of at least 3.2; seeking admission to a two-year, full-time master's program at a Department-approved university in the Washington, D.C., area",
+      "Fellows enter the U.S. Foreign Service after the fellowship",
+      "Selection weighs academic achievement, leadership and financial need"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://pickeringfellowship.org/",
+    "apply_url": "https://pickeringfellowship.org/how-to-apply/"
+  },
+  "provenance": {
+    "source_url": "https://pickeringfellowship.org/",
+    "source_name": "U.S. Department of State (administered by Howard University)",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

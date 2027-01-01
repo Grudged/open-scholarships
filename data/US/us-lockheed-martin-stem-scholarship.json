@@ -1,0 +1,59 @@
+{
+  "id": "us-lockheed-martin-stem-scholarship",
+  "name": "Lockheed Martin STEM Scholarship",
+  "sponsor": "Lockheed Martin",
+  "sponsor_type": "employer",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit-need",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "No new scholarships since the 2024 cycle; existing recipients are still renewed (checked 2027-01-01)."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior",
+      "undergraduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "High school seniors and college freshmen/sophomores majoring in engineering or computer science",
+      "U.S. citizens with financial need; renewable"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.lockheedmartin.com/en-us/who-we-are/communities/stem-education/lm-scholarship-program.html",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.lockheedmartin.com/en-us/who-we-are/communities/stem-education/lm-scholarship-program.html",
+    "source_name": "Lockheed Martin",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "archived",
+  "review_flags": [
+    "Archived 2027-01-01: the source says Lockheed Martin is not offering new STEM scholarships and is only renewing existing recipients."
+  ]
+}

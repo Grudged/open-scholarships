@@ -1,0 +1,58 @@
+{
+  "id": "us-nawic-founders-scholarship-foundation-scholarships",
+  "name": "NAWIC Founders' Scholarship Foundation Scholarships",
+  "sponsor": "National Association of Women in Construction",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": 2000,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "field",
+    "renewable": null,
+    "notes": "Awards start at $2,000."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-03-12",
+    "notes": "Applications are accepted October 31 through March 12 for the following academic year.",
+    "opens": "2026-10-31"
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "vocational",
+      "community-college"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 3.0,
+    "citizenship": [],
+    "other": [
+      "Undergraduate track: enrolled in a construction-related associate or bachelor's program with at least one term remaining and a 3.0 or higher GPA",
+      "Construction Trades track: enrolled in an approved construction-related apprenticeship or training program; high school seniors are eligible for this track"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://nfsf.nawic.org/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://nfsf.nawic.org/",
+    "source_name": "National Association of Women in Construction",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

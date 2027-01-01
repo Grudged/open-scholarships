@@ -1,0 +1,56 @@
+{
+  "id": "us-coca-cola-scholars-program",
+  "name": "Coca-Cola Scholars Program",
+  "sponsor": "Coca-Cola Scholars Foundation",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 20000,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "The Phase 1 application is open August 3 - September 30 each year; the 2027 application is closed."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 3.0,
+    "citizenship": [],
+    "other": [
+      "High school seniors (including home-schooled) in the 50 states, DC, Puerto Rico or select DoD schools who graduate in the current academic year",
+      "U.S. citizens, permanent residents, refugees, asylees, Cuban-Haitian entrants or humanitarian parolees; minimum 3.0 GPA",
+      "150 scholars selected each year; children and grandchildren of Coca-Cola employees are not eligible"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.coca-colascholarsfoundation.org/apply/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.coca-colascholarsfoundation.org/apply/",
+    "source_name": "Coca-Cola Scholars Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

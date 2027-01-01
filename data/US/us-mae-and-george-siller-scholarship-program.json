@@ -1,0 +1,57 @@
+{
+  "id": "us-mae-and-george-siller-scholarship-program",
+  "name": "Mae and George Siller Scholarship Program",
+  "sponsor": "Tunnel to Towers Foundation",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "service",
+    "renewable": null,
+    "notes": "Covers tuition and fees, books, housing and living costs after other education benefits are used."
+  },
+  "deadline": {
+    "type": "unknown",
+    "date": null,
+    "notes": "No application deadline is stated on the source."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "vocational",
+      "community-college"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 2.0,
+    "citizenship": [],
+    "other": [
+      "Legal children of families served by Tunnel to Towers' In the Line of Duty programs, and children of fallen military members (includes families previously eligible through the Children of Fallen Patriots Foundation)",
+      "Age 33 or younger; undergraduate degrees, accredited trade schools or certification programs; minimum 2.0 semester GPA"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://t2t.org/mae-and-george-siller-scholarship-program/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://t2t.org/mae-and-george-siller-scholarship-program/",
+    "source_name": "Tunnel to Towers Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

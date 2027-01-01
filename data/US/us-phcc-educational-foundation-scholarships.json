@@ -1,0 +1,57 @@
+{
+  "id": "us-phcc-educational-foundation-scholarships",
+  "name": "PHCC Educational Foundation Scholarships",
+  "sponsor": "PHCC Educational Foundation",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "field",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-05-01",
+    "notes": "The 2027 application period opens in January; all materials are due May 1."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "vocational",
+      "community-college"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Plumbing or HVACR apprentices, trade school students, or college students in studies directly related to the plumbing-heating-cooling industry",
+      "80 scholarships were awarded in 2026"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.phccfoundation.org/scholarship-program/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.phccfoundation.org/scholarship-program/",
+    "source_name": "PHCC Educational Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

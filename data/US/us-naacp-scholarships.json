@@ -1,0 +1,57 @@
+{
+  "id": "us-naacp-scholarships",
+  "name": "NAACP Scholarships",
+  "sponsor": "NAACP",
+  "sponsor_type": "civic",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit-need",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "The last cycle ran April 13 - May 22, 2026; 2027 dates are not yet posted."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior",
+      "undergraduate",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 3.0,
+    "citizenship": [],
+    "other": [
+      "Enrolled full-time or accepted at an accredited U.S. college or university; minimum 3.0 GPA",
+      "Several named scholarships, each with its own requirements and deadline"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://naacp.org/find-resources/scholarships-awards-internships/scholarships",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://naacp.org/find-resources/scholarships-awards-internships/scholarships",
+    "source_name": "NAACP",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

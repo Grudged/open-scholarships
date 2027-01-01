@@ -1,0 +1,57 @@
+{
+  "id": "us-women-in-aviation-international-scholarships",
+  "name": "Women in Aviation International Scholarships",
+  "sponsor": "Women in Aviation International",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "field",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "WAI2027 applications are closed; WAI2028 applications open in summer 2027."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "vocational",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "WAI membership is required to apply; race, ethnicity and gender are not considered in awarding",
+      "Scholarships for aviation and aerospace training and education"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.wai.org/scholarships",
+    "apply_url": "https://www.wai.org/apply-now"
+  },
+  "provenance": {
+    "source_url": "https://www.wai.org/scholarships",
+    "source_name": "Women in Aviation International",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

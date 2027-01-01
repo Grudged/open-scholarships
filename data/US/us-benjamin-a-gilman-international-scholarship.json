@@ -1,0 +1,56 @@
+{
+  "id": "us-benjamin-a-gilman-international-scholarship",
+  "name": "Benjamin A. Gilman International Scholarship",
+  "sponsor": "U.S. Department of State",
+  "sponsor_type": "federal",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "need",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "The Fall 2026 cycle closed October 1, 2026; dates for the next cycle are not yet posted."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "community-college"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "U.S. citizens or nationals who are undergraduates in good standing at a two- or four-year U.S. institution",
+      "Must be receiving a Federal Pell Grant; funds credit-bearing study or internships abroad"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.gilmanscholarship.org/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.gilmanscholarship.org/",
+    "source_name": "U.S. Department of State",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

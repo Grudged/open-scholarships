@@ -1,0 +1,57 @@
+{
+  "id": "us-society-of-women-engineers-scholarships",
+  "name": "Society of Women Engineers Scholarships",
+  "sponsor": "Society of Women Engineers",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "identity",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-02-01",
+    "notes": "The collegiate/graduate application is due February 1, 2027; the first-year (entering freshman) application has its own dates."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior",
+      "undergraduate",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Women in engineering and related fields; undergraduates must be enrolled in an ABET-accredited program",
+      "One application covers every Society-selected scholarship you qualify for"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://swe.org/scholarships-overview/",
+    "apply_url": "https://swe.org/apply-for-a-swe-scholarship/"
+  },
+  "provenance": {
+    "source_url": "https://swe.org/scholarships-overview/",
+    "source_name": "Society of Women Engineers",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

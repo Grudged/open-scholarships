@@ -1,0 +1,57 @@
+{
+  "id": "us-hacu-scholarship-program",
+  "name": "HACU Scholarship Program",
+  "sponsor": "Hispanic Association of Colleges and Universities",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit-need",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "varies",
+    "date": null,
+    "notes": "Each scholarship has its own deadline; the Fall 2026 awards closed in spring 2026."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "graduate",
+      "community-college"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Students attending a HACU-member college or university",
+      "Several sponsor-funded scholarships each cycle, each with its own eligibility criteria"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://hacu.net/programs/hacu-scholarship-program/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://hacu.net/programs/hacu-scholarship-program/",
+    "source_name": "Hispanic Association of Colleges and Universities",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

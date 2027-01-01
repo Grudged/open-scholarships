@@ -1,0 +1,59 @@
+{
+  "id": "us-marine-corps-scholarship-foundation-scholarship",
+  "name": "Marine Corps Scholarship Foundation Scholarship",
+  "sponsor": "Marine Corps Scholarship Foundation",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit-need",
+    "renewable": null,
+    "notes": "The average award is $5,000 per student per year."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-03-01",
+    "notes": "The undergraduate and associate degree application is open January 1 - March 1 each year; the career and technical education scholarship accepts applications year-round.",
+    "opens": "2027-01-01"
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior",
+      "undergraduate",
+      "vocational",
+      "community-college"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 2.0,
+    "citizenship": [],
+    "other": [
+      "Children of U.S. Marines (active duty, reserve, veteran or fallen) and of Navy Corpsmen, Chaplains or Religious Program Specialists attached to a Marine unit",
+      "Family adjusted gross income of $134,000 or less (waived for children of the fallen); minimum 2.0 GPA"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.mcsf.org/apply/",
+    "apply_url": "https://mcsf.scholarshipapps.org/"
+  },
+  "provenance": {
+    "source_url": "https://www.mcsf.org/apply/",
+    "source_name": "Marine Corps Scholarship Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

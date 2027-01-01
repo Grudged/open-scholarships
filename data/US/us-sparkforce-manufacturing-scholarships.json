@@ -1,0 +1,59 @@
+{
+  "id": "us-sparkforce-manufacturing-scholarships",
+  "name": "SparkForce Manufacturing Scholarships",
+  "sponsor": "SparkForce, The FMA Foundation",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 2000,
+    "currency": "USD",
+    "basis": "field",
+    "renewable": null,
+    "notes": "Up to $2,000 per semester."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-03-31",
+    "notes": "Fall 2027 semester: open January 1 - March 31, 2027. Spring 2028 semester: open July 1 - September 30, 2027.",
+    "opens": "2027-01-01"
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "vocational",
+      "community-college",
+      "undergraduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 2.5,
+    "citizenship": [],
+    "other": [
+      "Students pursuing a degree or certification leading to a manufacturing career at a community college, trade school or university",
+      "Full-time (12+ credit hours), or part-time (6+) if working; minimum GPA 2.5 for community, trade or technical college students and 3.0 for university students",
+      "Formerly Nuts, Bolts & Thingamajigs"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.fmamfg.org/foundation/scholarships",
+    "apply_url": "https://my.reviewr.com/s2/site/SparkForceFall2027"
+  },
+  "provenance": {
+    "source_url": "https://www.fmamfg.org/foundation/scholarships",
+    "source_name": "SparkForce, The FMA Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

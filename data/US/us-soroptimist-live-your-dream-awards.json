@@ -1,0 +1,60 @@
+{
+  "id": "us-soroptimist-live-your-dream-awards",
+  "name": "Soroptimist Live Your Dream Awards",
+  "sponsor": "Soroptimist International of the Americas",
+  "sponsor_type": "civic",
+  "type": "grant",
+  "award": {
+    "amount_min": null,
+    "amount_max": 16000,
+    "currency": "USD",
+    "basis": "need",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "Applications are accepted August 1 - November 15 each year."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "vocational",
+      "community-college",
+      "adult-returning",
+      "ged"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Women who provide the primary financial support for themselves and their dependents",
+      "Enrolled in or accepted to a vocational/skills training, high school equivalency or undergraduate degree program",
+      "Cash award of up to $16,000 usable for tuition, books, transportation or childcare"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.soroptimist.org/our-work/live-your-dream-awards/",
+    "apply_url": "https://www.soroptimist.org/our-work/live-your-dream-awards/apply-for-the-live-your-dream-awards.html"
+  },
+  "provenance": {
+    "source_url": "https://www.soroptimist.org/our-work/live-your-dream-awards/",
+    "source_name": "Soroptimist International of the Americas",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

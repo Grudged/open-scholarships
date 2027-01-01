@@ -1,0 +1,56 @@
+{
+  "id": "us-elks-legacy-awards",
+  "name": "Elks Legacy Awards",
+  "sponsor": "Elks National Foundation",
+  "sponsor_type": "civic",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 6000,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": "$6,000 paid as $1,500 a year for four years; 400 awards in the 2027 contest."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-02-01",
+    "notes": "The 2027 application is due February 1, 2027 at 11:59 a.m.; winners announced in late April 2027.",
+    "opens": "2026-09-01"
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "High school seniors who are children or grandchildren (including step-children and legal wards) of a living Elk who joined on or before April 1, 2024",
+      "Great-grandchildren are not eligible"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.elks.org/scholars/scholarships/Legacy.cfm",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.elks.org/scholars/scholarships/Legacy.cfm",
+    "source_name": "Elks National Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "us-noaa-ernest-f-hollings-undergraduate-scholarship",
+  "name": "NOAA Ernest F. Hollings Undergraduate Scholarship",
+  "sponsor": "National Oceanic and Atmospheric Administration",
+  "sponsor_type": "federal",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 9500,
+    "currency": "USD",
+    "basis": "field",
+    "renewable": null,
+    "notes": "Up to $9,500 a year for two years plus a paid 10-week summer internship ($700/week) at a NOAA facility."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-01-31",
+    "notes": "The 2027 application is open through January 31, 2027, 11:59 p.m."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "community-college"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 3.0,
+    "citizenship": [],
+    "other": [
+      "U.S. citizenship required; full-time second-year students in a four-year program (third-year in a five-year program), or community college/transfer students applying to a four-year institution",
+      "Declared major in a NOAA-mission field such as oceanic, environmental, biological or atmospheric sciences, mathematics, engineering or computer science; minimum 3.0 GPA"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.noaa.gov/office-education/hollings-scholarship",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.noaa.gov/office-education/hollings-scholarship",
+    "source_name": "National Oceanic and Atmospheric Administration",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

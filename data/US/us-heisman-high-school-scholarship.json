@@ -1,0 +1,58 @@
+{
+  "id": "us-heisman-high-school-scholarship",
+  "name": "Heisman High School Scholarship",
+  "sponsor": "The Heisman Trophy Trust",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "The source page is now a past-winners archive with no application (checked 2027-01-01)."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "High school senior scholar-athletes who also lead in their community",
+      "School, state and national award levels"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.heisman.com/high-school-scholarship/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.heisman.com/high-school-scholarship/",
+    "source_name": "The Heisman Trophy Trust",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "archived",
+  "review_flags": [
+    "Archived 2027-01-01: the Heisman High School Scholarship page shows only past winners and offers no way to apply."
+  ]
+}

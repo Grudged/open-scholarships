@@ -1,0 +1,56 @@
+{
+  "id": "us-nih-undergraduate-scholarship-program",
+  "name": "NIH Undergraduate Scholarship Program",
+  "sponsor": "National Institutes of Health",
+  "sponsor_type": "federal",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 20000,
+    "currency": "USD",
+    "basis": "merit-need",
+    "renewable": true,
+    "notes": "Up to $20,000 per academic year; awarded for one year and renewable."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-03-31",
+    "notes": "The application opens January 5, 2027 and closes March 31, 2027 at noon ET; reference letters are due April 7, 2027.",
+    "opens": "2027-01-05"
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 3.3,
+    "citizenship": [],
+    "other": [
+      "U.S. citizens or permanent residents with exceptional financial need; 3.3 or higher GPA or top five percent of class",
+      "Each year of support carries a paid summer at NIH and one year of full-time NIH work after graduation"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.training.nih.gov/research-training/pb/ugsp/",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.training.nih.gov/research-training/pb/ugsp/",
+    "source_name": "National Institutes of Health",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

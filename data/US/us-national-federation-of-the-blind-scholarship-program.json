@@ -1,0 +1,58 @@
+{
+  "id": "us-national-federation-of-the-blind-scholarship-program",
+  "name": "National Federation of the Blind Scholarship Program",
+  "sponsor": "National Federation of the Blind",
+  "sponsor_type": "civic",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 10000,
+    "currency": "USD",
+    "basis": "identity",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-03-31",
+    "notes": "The 2027 application deadline is March 31."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school-senior",
+      "undergraduate",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Legally blind in both eyes; resident of the 50 states, DC or Puerto Rico",
+      "Enrolled in a full-time degree program at an accredited college or university in fall 2027",
+      "Thirty $10,000 merit-based scholarships"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://nfb.org/programs-services/scholarships-and-awards/scholarship-program",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://nfb.org/programs-services/scholarships-and-awards/scholarship-program",
+    "source_name": "National Federation of the Blind",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

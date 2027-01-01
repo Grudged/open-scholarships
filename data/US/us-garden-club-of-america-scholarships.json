@@ -1,0 +1,56 @@
+{
+  "id": "us-garden-club-of-america-scholarships",
+  "name": "Garden Club of America Scholarships",
+  "sponsor": "The Garden Club of America",
+  "sponsor_type": "civic",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "field",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "varies",
+    "date": null,
+    "notes": "Deadlines vary by scholarship."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "30 merit-based scholarships across more than a dozen areas of study",
+      "Applicants may apply for only one scholarship, fellowship or award per year"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.gcamerica.org/scholarships",
+    "apply_url": "https://www.gcamerica.org/scholarships/apply"
+  },
+  "provenance": {
+    "source_url": "https://www.gcamerica.org/scholarships",
+    "source_name": "The Garden Club of America",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

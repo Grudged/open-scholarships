@@ -1,0 +1,55 @@
+{
+  "id": "us-james-madison-graduate-fellowship",
+  "name": "James Madison Graduate Fellowship",
+  "sponsor": "James Madison Memorial Fellowship Foundation",
+  "sponsor_type": "federal",
+  "type": "fellowship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 24000,
+    "currency": "USD",
+    "basis": "field",
+    "renewable": null,
+    "notes": "Up to $24,000 toward a master's degree, no more than $12,000 per academic year."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-03-01",
+    "notes": "Applications and letters of recommendation are due March 1."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "U.S. citizens who teach, or plan to teach, American history, American government, social studies or political science in grades 7-12",
+      "One fellowship per state per year as funding permits; carries a teaching obligation"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.jamesmadison.gov/",
+    "apply_url": "https://apply.mykaleidoscope.com/scholarships/2027JamesMadisonGraduateFellowship"
+  },
+  "provenance": {
+    "source_url": "https://www.jamesmadison.gov/",
+    "source_name": "James Madison Memorial Fellowship Foundation",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

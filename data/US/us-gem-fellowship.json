@@ -1,0 +1,55 @@
+{
+  "id": "us-gem-fellowship",
+  "name": "GEM Fellowship",
+  "sponsor": "National GEM Consortium",
+  "sponsor_type": "foundation",
+  "type": "fellowship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "merit",
+    "renewable": null,
+    "notes": "Full tuition and fees from a GEM member university, a stipend, and up to two paid summer internships with a GEM employer."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "Applications to at least three GEM member universities are due January 15 or the department's own deadline, whichever is earlier; see the source for the GEM application schedule."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": 2.8,
+    "citizenship": [],
+    "other": [
+      "Undergraduate seniors, current graduate students and returning graduates pursuing an MS or PhD in engineering or science",
+      "Minimum cumulative GPA 2.8 for the master's fellowship and 3.0 for the PhD fellowship"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.gemfellowship.org/gem-fellowship-program/",
+    "apply_url": "https://egem.gemfellowship.org/"
+  },
+  "provenance": {
+    "source_url": "https://www.gemfellowship.org/gem-fellowship-program/",
+    "source_name": "National GEM Consortium",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

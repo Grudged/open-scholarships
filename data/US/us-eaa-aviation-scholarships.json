@@ -1,0 +1,57 @@
+{
+  "id": "us-eaa-aviation-scholarships",
+  "name": "EAA Aviation Scholarships",
+  "sponsor": "Experimental Aircraft Association",
+  "sponsor_type": "foundation",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": null,
+    "currency": "USD",
+    "basis": "field",
+    "renewable": null,
+    "notes": null
+  },
+  "deadline": {
+    "type": "annual",
+    "date": null,
+    "notes": "Applications are open October 1 - December 16 each year."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "high-school",
+      "undergraduate",
+      "vocational"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Students pursuing flight training or post-secondary aviation education; must be at least 16 to apply",
+      "Proof of eligibility to study in the United States or Canada is required"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.eaa.org/eaa/youth/aviation-scholarships",
+    "apply_url": null
+  },
+  "provenance": {
+    "source_url": "https://www.eaa.org/eaa/youth/aviation-scholarships",
+    "source_name": "Experimental Aircraft Association",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}

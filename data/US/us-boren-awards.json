@@ -1,0 +1,56 @@
+{
+  "id": "us-boren-awards",
+  "name": "Boren Awards",
+  "sponsor": "National Security Education Program (Defense Language and National Security Education Office)",
+  "sponsor_type": "federal",
+  "type": "scholarship",
+  "award": {
+    "amount_min": null,
+    "amount_max": 25000,
+    "currency": "USD",
+    "basis": "service",
+    "renewable": null,
+    "notes": "Maximum depends on time abroad: $25,000 for 25-52 weeks, $12,500 for 12-24 weeks, $8,000 for 8-11 weeks (STEM majors only)."
+  },
+  "deadline": {
+    "type": "annual",
+    "date": "2027-01-20",
+    "notes": "2027 national deadlines: Boren Fellowships (graduate) January 20, 2027; Boren Scholarships (undergraduate) January 27, 2027. Campuses may set earlier deadlines."
+  },
+  "eligibility": {
+    "residency": [
+      "US"
+    ],
+    "education_level": [
+      "undergraduate",
+      "graduate"
+    ],
+    "fields_of_study": [],
+    "gpa_min": null,
+    "citizenship": [],
+    "other": [
+      "Boren Scholarships fund undergraduates and Boren Fellowships fund graduate students for language study abroad",
+      "Carries a national security public service commitment; see the source"
+    ],
+    "tags": [
+      "national"
+    ]
+  },
+  "geo": {
+    "state": null,
+    "scope": "national",
+    "counties": []
+  },
+  "links": {
+    "info_url": "https://www.borenawards.org/",
+    "apply_url": "https://www.borenawards.org/apply-now"
+  },
+  "provenance": {
+    "source_url": "https://www.borenawards.org/",
+    "source_name": "National Security Education Program (Defense Language and National Security Education Office)",
+    "last_verified": "2027-01-01",
+    "verification_method": "claude-extract",
+    "added": "2027-01-01"
+  },
+  "status": "needs-review"
+}
